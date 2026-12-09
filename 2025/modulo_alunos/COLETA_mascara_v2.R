@@ -5,7 +5,7 @@ library(dplyr)
 setwd("/home/pedro/Desktop/arquivos/pessoas/pgi/censo/modulo_alunos/")
 
 df <- read.csv(
-  "relatorio_detalhado_aluno_ies_572_20260422_091836.csv",
+  "relatorio_detalhado_aluno_ies_572_20260512_132800.csv",
   sep = ";",
   header = TRUE,
   stringsAsFactors = FALSE,
@@ -208,5 +208,5 @@ fim <- Sys.time()
 
 fim - inicio
 
-write.csv(df2, "saida_22_04_2026.csv", sep = ";", row.names = FALSE, na = "")
+write.csv(df2, "saida_12_05_2026_2.csv", sep = ";", row.names = FALSE, na = "")
 
